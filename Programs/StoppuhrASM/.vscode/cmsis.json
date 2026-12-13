@@ -1,0 +1,9 @@
+{
+    "targetSet": {
+        "StoppuhrASM": {
+            "activeTargetType": "ITSboard_Assembly"
+        }
+    },
+    "activeSolution": "../StoppuhrASM.csolution.yml",
+    "activeTarget": "ITSboard_Assembly"
+}
